@@ -7,6 +7,7 @@
     text-decoration: none!important;
     list-style: none!important;
     border: none!important;
+    outline: none!important;
 }
 :root {
     --white: #fff;
@@ -14,6 +15,7 @@
     --dark: #000;
     --main: #00102A;
     --sub-main: #e31e24;
+    --sub-main-2: #01A8FB;
     --inter: 'Inter', sans-serif;
 }
 body {
@@ -112,7 +114,7 @@ header nav .logout .log-icon:hover {
     height: auto;
     padding: 10px;
     box-shadow: 0 0 10px rgba(0,0,0,0.4);
-    margin: 10px auto;
+    margin: 20px auto;
     border-radius: 20px;
 }
 #dashboard .dashboard-container .img-cont {
@@ -179,6 +181,128 @@ header nav .logout .log-icon:hover {
 }
 #dashboard .dashboard-container .profile .result-btn a:hover::before {
     transform: translate(-50%, -50%) scale(15);
+}
+#create-account {
+    width: 100%;
+    height: auto;
+    padding: 10px 0;
+}
+#create-account .form-container.c-a {
+    width: 600px;
+    max-width: 100%;
+    height: auto;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 20px;
+}
+#create-account .form-container .head {
+    text-align: center;
+}
+#create-account .form-container .head .img-cont {
+    margin: 5px 0;
+}
+#create-account .form-container .head .img-cont img {
+    width: 100px;
+}
+#create-account .form-container .head h2 {
+    color: var(--black);
+    font-size: 35px;
+}
+#create-account .form-container .head p {
+    color: var(--black);
+    font-size: 14px;
+}
+#create-account .form-container form {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    margin: 20px auto;
+}
+#create-account .form-container form .box {
+    margin: 8px 0;
+}
+#create-account .form-container form .box label {
+    padding: 5px 0;
+    font-size: 15px;
+    color: var(--dark);
+}
+#create-account .form-container form .box input {
+    width: 100%;
+    height: auto;
+    padding: 10px;
+    color: var(--black);
+    font-size: 14px;
+    box-shadow: 0 0 2px rgba(0,0,0,0.3);
+    border-radius: 10px;
+}
+#create-account .form-container form .box input:focus {
+    outline: 1px solid var(--sub-main-2)!important;
+}
+#create-account .form-container form .form-btn {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: auto;
+    padding: 10px 30px;
+    border-radius: 20px;
+    background: var(--black);
+    font-size: 16px;
+    color: var(--white);
+    text-align: center;
+    font-weight: 500;
+    overflow: hidden;
+    margin: 20px auto;
+    z-index: 1;
+}
+#create-account .form-container form .form-btn::before {
+    position: absolute;
+    content: '';
+    left: 50%;
+    top: 50%;
+    width: 20px;
+    height: 20px;
+    background-color: var(--sub-main);
+    border-radius: 50%;
+    transform: translate(-50%, -50%) scale(0);
+    transition: transform 0.6s ease-out;
+    z-index: -1;
+}
+#create-account .form-container form .form-btn:active {
+    transform: scale(1.05);
+}
+#create-account .form-container form .form-btn:hover {
+    color: var(--white);
+}
+#create-account .form-container form .form-btn:hover::before {
+    transform: translate(-50%, -50%) scale(30);
+}
+#create-account .form-container form .d-a {
+    text-align: center;
+}
+#create-account .form-container form .d-a p {
+    font-size: 15px;
+}
+#create-account .form-container form .d-a p a {
+    color: var(--sub-main-2);
+}
+#create-account .form-container form .d-a p a:hover {
+    text-decoration: underline!important;
+}
+#create-account .form-container.login {
+    width: 500px;
+    max-width: 100%;
+    height: auto;
+    padding: 10px;
+    margin: 10px auto;
+    border-radius: 20px;
+}
+#create-account .form-container.login .forg-pass a {
+    float: right;
+    font-size: 15px;
+    color: var(--sub-main-2);
+}
+#create-account .form-container.login .forg-pass a:hover {
+    text-decoration: underline!important;
 }
 @media (max-width: 767px) {
     #dashboard .dashboard-container .img-cont {
